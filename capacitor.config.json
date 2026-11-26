@@ -1,0 +1,2 @@
+{ "appId": "com.carromstar", "appName": "Carrom Star", "webDir": "www",
+  "android": { "allowMixedContent": false }, "backgroundColor": "#160d38" }
